@@ -1,7 +1,3 @@
-# Pizza O Clock
+# pizza-o-clock-vehari-mockup
 
-Demo website concept for **Pizza O Clock** — Vehari.
-
-Live preview: https://pizza-o-clock-vehari-mockup.netlify.app
-
-_Static concept site built by M Afnan Khadim — https://mafnankhadim.dev/_
+Demo website concept. Live site: https://pizza-o-clock-vehari-mockup.netlify.app/
